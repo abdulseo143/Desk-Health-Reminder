@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdulseo143.github.io/Desk-Health-Reminder/sitemap.xml
