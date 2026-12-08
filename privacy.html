@@ -39,8 +39,8 @@
 <h2 id="data">2. Data the extension handles</h2>
 <div class="table-wrap"><table><thead><tr><th>Data</th><th>Details</th><th>Where it is kept</th></tr></thead><tbody>
 <tr><td>Your history</td><td>The time and amount of each drink you log, and the number of eye breaks and posture checks you complete each day. Up to 400 days are kept.</td><td>Only on your computer (<code>chrome.storage.local</code>)</td></tr>
-<tr><td>Your settings</td><td>Reminder intervals, active days and hours, water goal, glass size, units, and display and sound preferences.</td><td>Your browser profile (<code>chrome.storage.sync</code>), see section 3</td></tr>
-<tr><td>Pause status</td><td>Whether reminders are paused, and until when.</td><td>Only on your computer</td></tr>
+<tr><td>Your settings</td><td>Reminder intervals and break lengths, the break times you add (name, time, length and days), active days and hours, water goal, glass size, units, and display and sound preferences.</td><td>Your browser profile (<code>chrome.storage.sync</code>), see section 3</td></tr>
+<tr><td>Pause and break status</td><td>Whether reminders are paused and until when, and the name, length and end time of a break that is under way or snoozed.</td><td>Only on your computer</td></tr>
 <tr><td>Whether you are at the computer</td><td>If the "Hold reminders while I'm away" setting is on, the browser tells the extension whether the computer is active, unused or locked. The extension notes when you went away and which reminders were held. It does not see what you type or do.</td><td>Temporarily in memory, cleared when you return or close the browser</td></tr>
 </tbody></table></div>
 <p>Your water and break history is information about your wellbeing. We treat it as private: it is used only to show your own progress and is never sent to us or anyone else.</p>
@@ -48,7 +48,7 @@
 
 <h2 id="network">3. Network requests and browser sync</h2>
 <p>The extension makes no network requests of its own. All animations, sounds and code are included in the package you install.</p>
-<p>If you are signed in to your browser and have sync turned on, the browser may copy your extension <strong>settings</strong> to your other devices through its own sync service (for example, Google's service in Chrome). That service is run by your browser's provider under its own privacy policy. Your history and pause status are not synced.</p>
+<p>If you are signed in to your browser and have sync turned on, the browser may copy your extension <strong>settings</strong> to your other devices through its own sync service (for example, Google's service in Chrome). That service is run by your browser's provider under its own privacy policy. Your history and pause and break status are not synced.</p>
 
 <h2 id="perms">4. Permissions and why they are needed</h2>
 <div class="table-wrap"><table><thead><tr><th>Permission</th><th>Why it is needed</th></tr></thead><tbody>
